@@ -1,0 +1,23 @@
+
+STRUCTURAX - SIMULATION SUMMARY
+================================
+
+BUILDING INFORMATION
+Number of floors: 3
+Total building mass: 30000.00 kg
+Total building height: 9.00 m
+
+EARTHQUAKE RESPONSE
+Peak floor displacement: 0.012701 m
+Peak floor acceleration: 4.186760 m/s²
+Peak base shear: 116213.27 N
+Maximum interstorey drift ratio: 0.001937
+
+MODAL ANALYSIS
+Fundamental natural frequency: 3.1676 Hz
+Fundamental vibration period: 0.3157 seconds
+
+MODEL LIMITATIONS
+This is an educational simulation using a simplified
+linear shear-building model and synthetic ground motion.
+It is not a certified structural design or safety assessment.
